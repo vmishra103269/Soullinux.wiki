@@ -1,0 +1,5 @@
+Welcome to the Soullinux wiki! Your source for Soullinux documentation on the web.
+We hope that our Wiki pages are helpful whenever your face any problems.
+
+# The Distribution
+Soullinux is a secure, open-source, universal and lightweight Linux distro based on [Arch Linux](https://archlinux.org). Soullinux started as a part-time project by Venkatesh Mishra on 28 February 2022. Soullinux aims at providing Enterprise Level Security to Desktop Users. The distribution is based on Arch Linux which is a rolling release distribution but Soullinux has its own stable package repository called the Universe repository. The packages in our repository are thoroughly tested and are quite stable. We have support for both x86_64 and ARM machines. Soullinux has many security features that make it one of the most secure operating systems out there.
